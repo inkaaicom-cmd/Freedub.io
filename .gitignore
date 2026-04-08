@@ -1,0 +1,15 @@
+.idea
+tasks/
+cookies.txt
+.vscode/
+config/config*
+bin/
+models/
+uploads/
+app.log
+build/
+dist/
+
+# MACOS
+.DS_Store
+._*
